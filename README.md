@@ -19,132 +19,88 @@
 
 ## 👨‍💻 Sobre mim
 
-```rust
-struct Luiz {
-    nome: &'static str,
-    foco: Vec<&'static str>,
-    curioso_por: Vec<&'static str>,
-    cafe: bool,
-}
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h3>🔭 Curioso por dentro</h3>
+      Gosto de entender <b>como as coisas funcionam por baixo do capô</b>: engine 3D em OpenGL, sniffer de pacotes, alocadores de memória, ray tracer e streaming de tela.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🌐 Produtos completos</h3>
+      Da API ao app: <b>back-ends</b> em Rust, Node e Spring Boot, <b>front-ends</b> em React e <b>apps mobile</b> com Expo, tudo documentado e testado.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h3>🦀 Sistemas e performance</h3>
+      <b>Rust</b> e <b>C/C++ com CMake</b> são meu playground favorito, com Zig no radar para o próximo experimento.
+    </td>
+  </tr>
+</table>
 
-fn main() {
-    let eu = Luiz {
-        nome: "Luiz Felipe",
-        foco: vec!["Sistemas", "Backend", "Web", "Mobile", "IoT"],
-        curioso_por: vec!["Engines gráficas", "Alocadores de memória", "Redes", "Compiladores"],
-        cafe: true,
-    };
-    println!("🚀 Transformando café em código, de baixo nível a alto nível: {:?}", eu.foco);
-}
+<div align="center">
+
+### 🧬 Do bit à nuvem
+
+```mermaid
+flowchart LR
+    A["🔩 Firmware<br/>C++ · ESP32"] --> B["⚙️ Sistemas<br/><sub>C · C++ · Rust · Zig</sub>"]
+    B --> C["🧠 Back-end<br/><sub>Rust · Node · Spring Boot</sub>"]
+    C --> D["🖥️ Web e 📱 Mobile<br/><sub>React · React Native</sub>"]
+    D --> E["☁️ Cloud<br/><sub>Docker · Render · Vercel</sub>"]
+
+    style A fill:#0f0c29,stroke:#24c6dc,color:#ffffff
+    style B fill:#1b1747,stroke:#24c6dc,color:#ffffff
+    style C fill:#302b63,stroke:#24c6dc,color:#ffffff
+    style D fill:#3d4a8f,stroke:#24c6dc,color:#ffffff
+    style E fill:#24c6dc,stroke:#ffffff,color:#0f0c29
 ```
 
-- 🔭 Gosto de entender **como as coisas funcionam por dentro**: engine 3D com OpenGL, sniffer de pacotes, alocadores de memória, biblioteca de matemática 2D.
-- 🌐 Também construo **produtos completos**: APIs REST, aplicações React, apps mobile com Expo e firmware para ESP32.
-- 🦀 Me divirto muito com **Rust**, e uso **C/C++ com CMake** no dia a dia de projetos de sistemas.
-- 🌱 Sempre estudando, sempre com um projeto novo no `git init`.
+![Explorando](https://img.shields.io/badge/🧪_Explorando-WebTransport_·_QUIC_·_Zig_·_Ray_Tracing-302b63?style=for-the-badge)
+![Gosto](https://img.shields.io/badge/☕_Combustível-café_+_compilador-24c6dc?style=for-the-badge)
+
+</div>
 
 <br/>
 
 ## 🧰 Habilidades e Tecnologias
 
-### 💬 Linguagens
+<div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust"/>
-  <img src="https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white" alt="Zig"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/GLSL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="GLSL"/>
-  <img src="https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
-</p>
+<table>
+  <tr>
+    <td align="center" width="170"><b>💬 Linguagens</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp,c,rust,zig,java,ts,js,py,html,css&perline=10" height="48" alt="cpp,c,rust,zig,java,ts,js,py,html,css"/><br/><sub>C++ · C · Rust · Zig · Java · TypeScript · JavaScript · Python · GLSL · Shell</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🌐 Web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind,nodejs&perline=10" height="48" alt="react,nextjs,vite,tailwind,nodejs"/><br/><sub>React · Next.js · Vite · React Router · Tailwind · shadcn/ui · Axios</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>📱 Mobile e IoT</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,arduino,tauri&perline=10" height="48" alt="react,arduino,tauri"/><br/><sub>React Native · Expo · EAS · ESP32 · PlatformIO · WebSocket · Tauri</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>⚙️ Back-end</b></td>
+    <td><img src="https://skillicons.dev/icons?i=spring,maven,express,nodejs,sqlite&perline=10" height="48" alt="spring,maven,express,nodejs,sqlite"/><br/><sub>Spring Boot · Express · Axum · Tokio · Hono · JWT · Knex · SQLite · libSQL</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🛠️ Sistemas e Gráficos</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cmake,c,cpp,linux,nix,bash&perline=10" height="48" alt="cmake,c,cpp,linux,nix,bash"/><br/><sub>CMake · OpenGL · GLFW · GLM · Cargo · Npcap · clangd</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🐳 DevOps e Testes</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,git,jest,postman&perline=10" height="48" alt="docker,githubactions,git,jest,postman"/><br/><sub>Docker · Docker Compose · GitHub Actions · Jest · Playwright · Postman</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>☁️ Cloud e Hospedagem</b></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,gcp,vercel&perline=10" height="48" alt="aws,gcp,vercel"/><br/><sub>Google Cloud · AWS · Vercel · Render · Railway · Turso · GitHub Pages</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>🧪 Ferramentas</b></td>
+    <td><img src="https://skillicons.dev/icons?i=clion,idea,vscode,neovim&perline=10" height="48" alt="clion,idea,vscode,neovim"/><br/><sub>CLion · IntelliJ · VS Code · WSL2 · Claude Code</sub></td>
+  </tr>
+</table>
 
-### 🌐 Web (Front-end)
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
-  <img src="https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white" alt="React Router"/>
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/shadcn/ui-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="shadcn/ui"/>
-  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios"/>
-</p>
-
-### 📱 Mobile e IoT
-
-<p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
-  <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32"/>
-  <img src="https://img.shields.io/badge/PlatformIO-F5822A?style=for-the-badge&logo=platformio&logoColor=white" alt="PlatformIO"/>
-  <img src="https://img.shields.io/badge/WebSocket-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSocket"/>
-</p>
-
-### ⚙️ Back-end e APIs
-
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
-  <img src="https://img.shields.io/badge/Tokio-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Tokio"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-  <img src="https://img.shields.io/badge/Knex.js-D26B38?style=for-the-badge&logo=knexdotjs&logoColor=white" alt="Knex"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
-</p>
-
-### 🛠️ Sistemas, Gráficos e Build
-
-<p>
-  <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake"/>
-  <img src="https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white" alt="OpenGL"/>
-  <img src="https://img.shields.io/badge/GLFW-3C3C3C?style=for-the-badge&logo=glfw&logoColor=white" alt="GLFW"/>
-  <img src="https://img.shields.io/badge/Cargo-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Cargo"/>
-  <img src="https://img.shields.io/badge/clangd-262D3A?style=for-the-badge&logo=llvm&logoColor=white" alt="clangd"/>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark / Npcap"/>
-  <img src="https://img.shields.io/badge/Nix-5277C3?style=for-the-badge&logo=nixos&logoColor=white" alt="Nix"/>
-</p>
-
-### 🐳 Containers, DevOps e Testes
-
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Compose"/>
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-  <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" alt="Jest"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-</p>
-
-### ☁️ Hospedagem e Cloud
-
-<p>
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud"/>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" alt="Render"/>
-  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" alt="Railway"/>
-  <img src="https://img.shields.io/badge/Turso-4FF8D2?style=for-the-badge&logo=turso&logoColor=black" alt="Turso"/>
-  <img src="https://img.shields.io/badge/GitHub_Pages-222222?style=for-the-badge&logo=githubpages&logoColor=white" alt="GitHub Pages"/>
-  <img src="https://img.shields.io/badge/Expo_EAS-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo EAS"/>
-</p>
-
-### 🧪 Editores e Ambiente
-
-<p>
-  <img src="https://img.shields.io/badge/CLion-000000?style=for-the-badge&logo=clion&logoColor=white" alt="CLion"/>
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/WSL2-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="WSL2"/>
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code"/>
-</p>
+</div>
 
 <br/>
 
@@ -378,30 +334,15 @@ Experimento com a **Gemini Live API** do Google: personagens de IA com **voz, á
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=L-0-W&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f0c29" alt="GitHub Stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=L-0-W&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0f0c29" alt="Top Langs"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=L-0-W&theme=tokyonight&hide_border=true&background=0f0c29" alt="GitHub Streak"/>
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=L-0-W&theme=tokyonight" alt="Profile details"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=L-0-W&bg_color=0f0c29&color=24c6dc&line=7b68ee&point=ffffff&area=true&hide_border=true" alt="Activity Graph" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🏆 Troféus
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=L-0-W&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies"/>
+<table>
+  <tr>
+    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api?username=L-0-W&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0f0c29" alt="GitHub Stats"/></td>
+    <td align="center"><img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=L-0-W&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0f0c29" alt="Top Langs"/></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="https://streak-stats.demolab.com?user=L-0-W&theme=tokyonight&hide_border=true&background=0f0c29" alt="GitHub Streak"/></td>
+  </tr>
+</table>
 
 </div>
 
