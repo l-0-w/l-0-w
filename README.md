@@ -42,10 +42,10 @@
 
 ```mermaid
 flowchart LR
-    A["🔩 Firmware<br/>C++ · ESP32"] --> B["⚙️ Sistemas<br/><sub>C · C++ · Rust · Zig</sub>"]
-    B --> C["🧠 Back-end<br/><sub>Rust · Node · Spring Boot</sub>"]
-    C --> D["🖥️ Web e 📱 Mobile<br/><sub>React · React Native</sub>"]
-    D --> E["☁️ Cloud<br/><sub>Docker · Render · Vercel</sub>"]
+    A["🔩 Firmware<br/>C++ · ESP32"] --> B["⚙️ Sistemas<br/>C · C++ · Rust · Zig"]
+    B --> C["🧠 Back-end<br/>Rust · Node · Spring Boot"]
+    C --> D["🖥️ Web e 📱 Mobile<br/>React · React Native"]
+    D --> E["☁️ Cloud<br/>Docker · Render · Vercel"]
 
     style A fill:#0f0c29,stroke:#24c6dc,color:#ffffff
     style B fill:#1b1747,stroke:#24c6dc,color:#ffffff
